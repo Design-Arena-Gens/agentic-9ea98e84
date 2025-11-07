@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-feature-settings: "ss01", "ss03", "cv08";
+}
+
+body {
+  color: #fef9ed;
+  background-color: #070d11;
+  min-height: 100vh;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+.heading-display {
+  font-family: var(--font-playfair), "Playfair Display", Georgia, serif;
+  letter-spacing: 0.02em;
+}
+
+.body-text {
+  font-family: var(--font-inter), "Inter", "Segoe UI", system-ui, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
